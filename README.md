@@ -1,26 +1,27 @@
-# CleanIG
+# reelsblocker
 
-A tiny userscript that strips the doomscroll surfaces out of Instagram's mobile web, while keeping DMs, stories, and the social parts intact.
+A tiny userscript that strips the doomscroll surfaces out of Instagram's mobile web, while keeping DMs, stories, and the social parts intact to still stay somewhat connected.
 
 ## What it does
 
 - Hides the **Reels tab** in the bottom nav bar.
-- Hides the **Explore trending grid** — but keeps search fully working.
-- Shows a friendly "this is off" screen if you land on `/reels/` directly.
+- Hides the **Explore trending grid** but keeps search fully working.
 
 ## What it leaves alone
 
 - Direct messages.
 - Stories (top of home feed).
-- Reels friends send you in DMs (including the "swipe for related reels" feature *inside* that chat context — useful for sharing reels back and forth without doomscrolling).
+- Reels friends send you in DMs (including the "swipe for related reels" feature *inside* that chat context. It's useful for sharing reels back and forth without doomscrolling).
 - Search: type into the search bar, tap into profiles or hashtags, all normal.
 - Likes, comments, profile, notifications.
 
 ## Why
 
-I wanted to kill the parts of Instagram designed to pull me in, but keep the parts that are actually social. Blocking the app entirely felt like overkill — I still want to send my friends reels in the group chat.
+I don't want to doomscroll anymore, but I dont mind **scrolling** to see whats going on in the world and also stay connected. I was feeling overwhelemed by information and content I was feeding myself. While building this project I realized how many areas are filled with reels in this one app. Theres reels on your home page, search page, reels page, and DM's... 4 functions meant to serve completely different purposes, all sneaking in reels. I don't mind reels, I just don't want to see them everywhere and have such easy access to them. So I kept them present in some areas only. 
 
-Modifying the native Instagram app isn't possible (sealed binary). The web version, on the other hand, is just HTML and CSS — a userscript can reshape it however you want.
+Also I care about my data (sometimes), thats why I opted in to build a reelblocker myself, rather than paying for an app/ subscription doing the same exact thing. Nothing between me and Instagram except Safari, which is the same trust boundary I already accept, and the code is 200 lines you can read before installing.
+
+I could go on and on about this topic and answering your "Why"...
 
 ## How it works
 
